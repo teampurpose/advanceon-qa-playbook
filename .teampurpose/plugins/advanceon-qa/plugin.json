@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "advanceon-qa",
+  "version": "0.1.0",
+  "description": "Help QA review AdvanceOn stories and draft traceable manual test cases.",
+  "extensions": {
+    "io.github.teampurpose": {
+      "interface": {
+        "cli": {
+          "env": "node@^22.0.0"
+        }
+      }
+    }
+  }
+}
